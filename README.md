@@ -1,23 +1,23 @@
 ### `~ $ whoami`
 
-<div align="center">
-    <table width="100%">
-        <tr>
-            <td width="64%" valign="middle">
-                <p></p>
-                <h1>Sparsh Chaurasia</h1>
-                <h3>Full-Stack Developer</h3>
-                <p>Building and sharing work in public</p>
-                <p>📍 Delhi, India</p>
-                <p><a href="https://github.com/SparshChaurasia">💼 LinkedIn</a> &nbsp;·&nbsp; <a href="https://instagram.com/sparshchaurasia_">📸 Instagram</a> &nbsp;·&nbsp; <a href="https://sparsh0021.pythonanywhere.com/">🌐 Website</a></p>
-            </td>
-            <td width="36%" valign="middle" align="center">
-            <img src="https://avatars.githubusercontent.com/u/96065525?u=786d5d963927f02126172874b19c9817322fd5e9&amp;v=4" width="180" alt="Sparsh Chaurasia GitHub avatar" />
-            </td>
-        </tr>
-    </table>
-</div>
-
+<table width="100%">
+  <tr>
+    <td width="600" valign="middle" align="left">
+      <h1>Sparsh Chaurasia</h1>
+      <h3>Full-Stack Developer</h3>
+      <p>Building and sharing work in public</p>
+      <p>📍 Delhi, India</p>
+      <p>
+        <a href="https://github.com/SparshChaurasia">💼 LinkedIn</a> &nbsp;·&nbsp;
+        <a href="https://instagram.com/sparshchaurasia_">📸 Instagram</a> &nbsp;·&nbsp;
+        <a href="https://sparsh0021.pythonanywhere.com/">🌐 Website</a>
+      </p>
+    </td>
+    <td width="300" valign="middle" align="center">
+      <img src="https://avatars.githubusercontent.com/u/96065525?u=786d5d963927f02126172874b19c9817322fd5e9&amp;v=4" width="180" alt="Sparsh Chaurasia GitHub avatar" />
+    </td>
+  </tr>
+</table>
 
 ### `~ $ cat about.txt`
 
@@ -29,14 +29,40 @@
 ### `~ $ ls -t projects | head -5`
 
 <table>
-<thead><tr><th align="left">Project</th><th align="left">About</th><th align="right">★</th></tr></thead>
-<tbody>
-<tr><td align="left"><a href="https://github.com/SparshChaurasia/VotingApp">VotingApp</a></td><td align="left">—</td><td align="right">0</td></tr>
-<tr><td align="left"><a href="https://github.com/SparshChaurasia/WirelessQuizBuzzerSystem">WirelessQuizBuzzerSystem</a></td><td align="left">—</td><td align="right">0</td></tr>
-<tr><td align="left"><a href="https://github.com/SparshChaurasia/RFIDAttendance">RFIDAttendance</a></td><td align="left">—</td><td align="right">0</td></tr>
-<tr><td align="left"><a href="https://github.com/SparshChaurasia/HousePointsManagementSystem">HousePointsManagementSystem</a></td><td align="left">—</td><td align="right">0</td></tr>
-<tr><td align="left"><a href="https://github.com/SparshChaurasia/DiscordBot">DiscordBot</a></td><td align="left">—</td><td align="right">0</td></tr>
-</tbody>
+  <thead>
+    <tr>
+      <th align="left">Project</th>
+      <th align="left">About</th>
+      <th align="right">★</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left"><a href="https://github.com/SparshChaurasia/VotingApp">VotingApp</a></td>
+      <td align="left">—</td>
+      <td align="right">0</td>
+    </tr>
+    <tr>
+      <td align="left"><a href="https://github.com/SparshChaurasia/WirelessQuizBuzzerSystem">WirelessQuizBuzzerSystem</a></td>
+      <td align="left">—</td>
+      <td align="right">0</td>
+    </tr>
+    <tr>
+      <td align="left"><a href="https://github.com/SparshChaurasia/RFIDAttendance">RFIDAttendance</a></td>
+      <td align="left">—</td>
+      <td align="right">0</td>
+    </tr>
+    <tr>
+      <td align="left"><a href="https://github.com/SparshChaurasia/HousePointsManagementSystem">HousePointsManagementSystem</a></td>
+      <td align="left">—</td>
+      <td align="right">0</td>
+    </tr>
+    <tr>
+      <td align="left"><a href="https://github.com/SparshChaurasia/DiscordBot">DiscordBot</a></td>
+      <td align="left">—</td>
+      <td align="right">0</td>
+    </tr>
+  </tbody>
 </table>
 
 ### `~ $ cat stack.txt`
@@ -53,24 +79,26 @@ c           █                      1%
 ### `~ $ ls tools/`
 
 <p align="left">
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=py,django,flask,html,css,tailwind,bootstrap,git,linux,mysql,sqlite,arduino,unity" alt="Languages and Tools" /></a>
+  <a href="https://www.python.org/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=py,django,flask,html,css,tailwind,bootstrap,git,linux,mysql,sqlite,arduino,unity" alt="Languages and Tools" />
+  </a>
 </p>
 
 ### `~ $ stats`
 
 <table width="100%">
-<tr>
-<td width="25%" align="center"><strong>21</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>25</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>2</strong><br /><sub>Followers</sub></td>
-</tr>
+  <tr>
+    <td width="25%" align="center"><strong>21</strong><br /><sub>Repositories</sub></td>
+    <td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+    <td width="25%" align="center"><strong>25</strong><br /><sub>Contributions</sub></td>
+    <td width="25%" align="center"><strong>2</strong><br /><sub>Followers</sub></td>
+  </tr>
 </table>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SparshChaurasia&" alt="GitHub Streak" />
+<p align="left">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SparshChaurasia&theme=dark" alt="GitHub Streak" />
 </p>
 
-<p align="center">
+<p align="left">
   <img src="https://komarev.com/ghpvc/?username=SparshChaurasia&label=Profile+views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
