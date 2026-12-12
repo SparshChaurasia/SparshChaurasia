@@ -12,6 +12,7 @@
         <a href="https://instagram.com/sparshchaurasia_">📸 Instagram</a> &nbsp;·&nbsp;
         <a href="https://sparsh0021.pythonanywhere.com/">🌐 Website</a>
       </p>
+      <p>&nbsp;</p>
     </td>
     <td width="300" valign="middle" align="center">
       <img src="https://avatars.githubusercontent.com/u/96065525?u=786d5d963927f02126172874b19c9817322fd5e9&amp;v=4" width="180" alt="Sparsh Chaurasia GitHub avatar" />
@@ -78,11 +79,40 @@ c           █                      1%
 
 ### `~ $ ls tools/`
 
-<p align="left">
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=py,django,flask,html,css,tailwind,bootstrap,git,linux,mysql,sqlite,arduino,unity" alt="Languages and Tools" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td align="left"><strong>Frontend</strong></td>
+    <td align="left">
+      <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,js" height="36" alt="Frontend: React, Next.js, HTML5, CSS3, JavaScript" />
+    </td>
+  </tr>
+  <tr>
+    <td align="left"><strong>Backend</strong></td>
+    <td align="left">
+      <img src="https://skillicons.dev/icons?i=py,django,c" height="36" alt="Backend: Python, Django, C" />
+    </td>
+  </tr>
+  <tr>
+    <td align="left"><strong>Database</strong></td>
+    <td align="left">
+      <img src="https://skillicons.dev/icons?i=mysql,sqlite" height="36" alt="Database: MySQL, SQLite" />
+    </td>
+  </tr>
+  <tr>
+    <td align="left"><strong>Tools</strong></td>
+    <td align="left">
+      <img src="https://skillicons.dev/icons?i=git,github,bash" height="36" alt="Tools: Git, GitHub, Bash" />
+      <img src="https://img.shields.io/badge/Google_Antigravity-242938?style=for-the-badge&logo=google&logoColor=white" height="36" alt="Google Antigravity" />
+    </td>
+  </tr>
+  <tr>
+    <td align="left"><strong>Hardware</strong></td>
+    <td align="left">
+      <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" height="36" alt="Hardware: Arduino, Raspberry Pi" />
+      <img src="https://img.shields.io/badge/NodeMCU-242938?style=for-the-badge&logo=espressif&logoColor=white" height="36" alt="NodeMCU" />
+    </td>
+  </tr>
+</table>
 
 ### `~ $ stats`
 
