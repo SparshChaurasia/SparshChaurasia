@@ -102,14 +102,14 @@ c           █                      1%
     <td align="left"><strong>Tools</strong></td>
     <td align="left">
       <img src="https://skillicons.dev/icons?i=git,github,bash" height="36" alt="Tools: Git, GitHub, Bash" />
-      <img src="https://img.shields.io/badge/Google_Antigravity-242938?style=for-the-badge&logo=google&logoColor=white" height="36" alt="Google Antigravity" />
+      <img src="./assets/icons/antigravity.svg" height="36" width="36" alt="Google Antigravity" />
     </td>
   </tr>
   <tr>
     <td align="left"><strong>Hardware</strong></td>
     <td align="left">
       <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" height="36" alt="Hardware: Arduino, Raspberry Pi" />
-      <img src="https://img.shields.io/badge/NodeMCU-242938?style=for-the-badge&logo=espressif&logoColor=white" height="36" alt="NodeMCU" />
+      <img src="./assets/icons/nodemcu.svg" height="36" width="36" alt="NodeMCU" />
     </td>
   </tr>
 </table>
